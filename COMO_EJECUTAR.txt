@@ -1,0 +1,18 @@
+COMO EJECUTAR EL PROYECTO
+=========================
+
+1. Entra a: DemoTemplateOGL\x64\Debug
+2. Haz doble clic en: "Ejecutar Demo.bat"
+   (NO abras DemoTemplateOGL.exe directamente)
+
+El archivo .bat cambia la carpeta de trabajo a:
+   DemoTemplateOGL\DemoTemplateOGL
+para que el juego encuentre las carpetas shaders, models, skydome,
+textures, fnf y billboards.
+
+Las DLL (freetype.dll, assimp-vc143-mt.dll, FreeImage.dll, etc.)
+deben permanecer en la misma carpeta que DemoTemplateOGL.exe.
+
+Si vuelves a compilar en Visual Studio, el proyecto ya tiene un
+evento post-compilacion que copia automaticamente las DLLs x64
+junto al ejecutable.
